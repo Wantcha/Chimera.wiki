@@ -2,7 +2,7 @@
 
 A Lua Script can be loaded and executed through the use of a Lua Script Component, which is at the moment the only component that can have multiple instances of itself on an entity.
 
-The user can directly work on the entity on which the Lua Script Component is sitting on by using the `entity` keyword, which is reserved for this type of behaviour. e.g. `entity:GetTransformComponent()`, 'entity.name()'
+The user can directly work on the entity on which the Lua Script Component is sitting on by using the `entity` keyword, which is reserved for this type of behaviour. e.g. `entity:GetTransformComponent()`, `entity.name()`
 
 ## Structure and functions
 
