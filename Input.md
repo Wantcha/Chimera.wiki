@@ -4,16 +4,16 @@
 
 **Input** is a table containing all the functions required to check for different kinds of keyboard and mouse input from the user.
 
-### - bool IsKeyDown (Keycode key)
+### - bool Input.IsKeyDown (Keycode key)
 Returns true for every frame that the specified _key_ is pressed.
 
-### - bool IsKeyPressed (Keycode key)
+### - bool Input.IsKeyPressed (Keycode key)
 Returns true the first frame that the specified _key_ is pressed.
 
-### - bool IsMousePressed (int button)
+### - bool Input.IsMousePressed (int button)
 Returns true for every frame that the specified mouse _button_ is pressed. (0 is left-click, 1 is right-click, 2 is middle-click)
 
-### - pair GetMousePosition ()
+### - pair Input.GetMousePosition ()
 Returns the position of the mouse cursor in window pixel coordinates (where 0.0 is considered to be the bottom-left position of the window)
 
 
