@@ -79,3 +79,48 @@ In terms of functions, the CircleCollider2D Component has almost identical prope
 
 ### - float CircleCollider2DComponent.radius
 Value controlling the radius of this circle collider.
+
+
+
+***
+
+
+## Contact2D
+Variable type usually returned by the built-in `CollisionEnter2D` and `CollisionExit2D` callback functions that contains information about a collision.
+
+### - Entity Contact2D.entity
+The entity with which the current entity collided with.
+
+### - Collider2D Contact2D.collider
+The collider of this entity that detected the collision update.
+
+### - Collider2D Contact2D.otherCollider
+The collider of the collided entity that detected the collision update.
+
+### - int Contact2D.contactCount
+The number of collision points detected (can be either 1 or 2)
+
+### - Vector2[] Contact2D.contactPositions
+The 2D positions of the detected collisions.
+
+### - Vector2 Contact2D.normal
+The 2D direction vector of the collision normal.
+
+
+## Collider2D
+Variable type from which the 2D collider components inherit from.
+
+### - bool Collider2D.isSensor
+Property indicating whether this collider is a sensor.
+
+### - float Collider2D.friction
+The friction coefficient of this collider.
+
+### - float Collider2D.friction
+The friction coefficient of this collider.
+
+### - float Collider2D.density
+The density value of this collider.
+
+### - Entity Collider2D.GetEntity()
+The entity on which this collider sits on.
