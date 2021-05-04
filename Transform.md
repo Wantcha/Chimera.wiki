@@ -1,5 +1,6 @@
 # Transform Component
 TransformComponent is a variable type working with both information about the transform of the entity and utility functions regarding it.
+It can be retrieved from an entity using the **GetTransformComponent()** function.
 
 ### - TransformComponent.position
 Position of the entity in world space.
