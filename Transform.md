@@ -1,6 +1,4 @@
-# The Transform Component
-
-## Transform Component
+# Transform Component
 TransformComponent is a variable type working with both information about the transform of the entity and utility functions regarding it.
 
 ### - TransformComponent.position
