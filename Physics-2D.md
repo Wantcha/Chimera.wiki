@@ -107,6 +107,9 @@ The 2D positions of the detected collisions.
 The 2D direction vector of the collision normal.
 
 
+---
+
+
 ## Collider2D
 Variable type from which the 2D collider components inherit from.
 
