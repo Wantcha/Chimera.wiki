@@ -4,4 +4,4 @@ Chimera is (currently) a 2.5D game engine written in C++, using OpenGL as graphi
 
 In this wiki you can find the (still work-in-progress) Lua scripting API that allows you to program the logic of the game. If you have issues with scripting inside of Chimera, refer to this API, or, if it comes to worst, the official LUA documentation.
 
-
+You can start learning how to use the engine by either jumping straight into the [Lua API Documentation](https://github.com/Wantcha/Chimera/wiki/Lua-Scripting-API-Documentation), or take a look at the [How to Make a Game in Chimera](https://github.com/Wantcha/Chimera/wiki/Making-a-simple-2D-game-in-Chimera) article page, where I explain how to go about building a simple 2D game about fish and bombs.
