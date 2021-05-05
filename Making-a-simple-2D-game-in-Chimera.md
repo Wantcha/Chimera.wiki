@@ -6,6 +6,8 @@ Despite its still relatively primitive stage, Chimera is a fully functional game
 
 When opening Chimera, you will be prompted to create a new project or open an existing one. We're gonna select New Project and select an empty folder where our project will be set up.
 
+![Photo](https://imgur.com/YVs0XZO)
+
 After that, we are now free to use Chimera and are directed into an empty scene. We will go to File -> Save Scene as.... We will go into our assets folder and save our scene with the name "MainScene.chimera".
 
 ## 2. Creating Entities and attaching textures
