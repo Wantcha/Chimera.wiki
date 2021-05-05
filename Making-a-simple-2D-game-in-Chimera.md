@@ -40,7 +40,7 @@ After that, we simply compare our current X position to the value we've just con
 
 ![bomb](https://i.imgur.com/PDo0HC0.png)
 
-Ignore that `trans.rotation` line for now. We can go ahead and save this, go in the editor and attach a Lua Script Component to the bomb and specify this script from the Properties, similar to how we did for the textures. Now, if we hit Play at the top of the screen to enter Play Mode, we should see the bomb slowly moving to the right and disappearing (make sure the bomb is placed within the Game view bounds before). Exiting Play Mode will revert all changes made during this mode, so we don't have to worry about creating the bomb again.
+I've also gone and added a `rotationSpeed` variable that we can use to make the bombs also rotate when moving. We can go ahead and save this, go in the editor and attach a Lua Script Component to the bomb and specify this script from the Properties, similar to how we did for the textures. Now, if we hit Play at the top of the screen to enter Play Mode, we should see the bomb slowly moving to the right and disappearing (make sure the bomb is placed within the Game view bounds before). Exiting Play Mode will revert all changes made during this mode, so we don't have to worry about creating the bomb again.
 
 ## 4. Creating Entity Wraps and making bombs spawn
 
